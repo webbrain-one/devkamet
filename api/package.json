@@ -9,7 +9,7 @@
   "scripts": {
     "build": "tsc",
     "start": "tsc & node .",
-    "dev": "NODE_ENV=development nodemon ./server.ts",
+    "dev": "nodemon ./server.ts",
     "stage": "NODE_ENV=staging nodemon ./server.ts",
     "prod": "NODE_ENV=production nodemon ./server.ts"
   },
